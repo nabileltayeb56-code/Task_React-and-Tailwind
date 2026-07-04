@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.btn {
+    background-image: linear-gradient(135deg, #478ac9, #24d9ea);
+}
